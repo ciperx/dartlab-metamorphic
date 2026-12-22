@@ -1,0 +1,502 @@
+{
+ "connectivity": {
+  "relabel_invariance": {
+   "passed": 600,
+   "failed": 0,
+   "examples": []
+  },
+  "duplicate_edge_invariance": {
+   "passed": 600,
+   "failed": 0,
+   "examples": []
+  },
+  "edge_addition_monotone_components": {
+   "passed": 600,
+   "failed": 0,
+   "examples": []
+  }
+ },
+ "queue_mm1": {
+  "scale_invariance": {
+   "passed": 400,
+   "failed": 0,
+   "examples": []
+  },
+  "stability_consistent": {
+   "passed": 400,
+   "failed": 0,
+   "examples": []
+  },
+  "wait_monotone_in_arrival": {
+   "passed": 400,
+   "failed": 0,
+   "examples": []
+  }
+ },
+ "regret_matching": {
+  "gap_nonnegative_and_ordered": {
+   "passed": 200,
+   "failed": 0,
+   "examples": []
+  },
+  "relabel_invariance": {
+   "passed": 200,
+   "failed": 0,
+   "examples": []
+  },
+  "positive_scale_equivariance": {
+   "passed": 199,
+   "failed": 1,
+   "examples": [
+    {
+     "game": [
+      [
+       -1,
+       1
+      ],
+      [
+       -2,
+       0
+      ],
+      [
+       3,
+       -2
+      ],
+      [
+       -2,
+       -1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     "k": 7
+    }
+   ]
+  },
+  "constant_shift_invariance": {
+   "passed": 200,
+   "failed": 0,
+   "examples": []
+  }
+ },
+ "push_sum": {
+  "edge_order_invariance": {
+   "passed": 400,
+   "failed": 0,
+   "examples": []
+  },
+  "self_loop_invariance": {
+   "passed": 400,
+   "failed": 0,
+   "examples": []
+  },
+  "relabel_invariance": {
+   "passed": 400,
+   "failed": 0,
+   "examples": []
+  },
+  "mass_error_reported_consistent": {
+   "passed": 400,
+   "failed": 0,
+   "examples": []
+  }
+ },
+ "ramsey": {
+  "witness_valid_n<=5": {
+   "passed": 3,
+   "failed": 0,
+   "examples": []
+  },
+  "determinism": {
+   "passed": 4,
+   "failed": 0,
+   "examples": []
+  },
+  "exhausted_n6": {
+   "passed": 1,
+   "failed": 0,
+   "examples": []
+  }
+ },
+ "causal": {
+  "exhaustive_4node": {
+   "cases": 26064,
+   "mismatch_isolated_node_rejection": 2232,
+   "mismatch_other": 15,
+   "examples_other": [
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "b",
+       "c"
+      ]
+     ],
+     "t": "c",
+     "y": "a",
+     "Z": [
+      "b"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "a",
+       "d"
+      ],
+      [
+       "b",
+       "c"
+      ]
+     ],
+     "t": "c",
+     "y": "a",
+     "Z": [
+      "b"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "a",
+       "d"
+      ],
+      [
+       "b",
+       "c"
+      ]
+     ],
+     "t": "c",
+     "y": "a",
+     "Z": [
+      "b",
+      "d"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "b",
+       "d"
+      ]
+     ],
+     "t": "d",
+     "y": "a",
+     "Z": [
+      "b"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "a",
+       "c"
+      ],
+      [
+       "b",
+       "d"
+      ]
+     ],
+     "t": "d",
+     "y": "a",
+     "Z": [
+      "b"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "a",
+       "c"
+      ],
+      [
+       "b",
+       "d"
+      ]
+     ],
+     "t": "d",
+     "y": "a",
+     "Z": [
+      "b",
+      "c"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "b",
+       "c"
+      ],
+      [
+       "b",
+       "d"
+      ]
+     ],
+     "t": "c",
+     "y": "a",
+     "Z": [
+      "b"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "b",
+       "c"
+      ],
+      [
+       "b",
+       "d"
+      ]
+     ],
+     "t": "c",
+     "y": "a",
+     "Z": [
+      "b",
+      "d"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "b",
+       "c"
+      ],
+      [
+       "b",
+       "d"
+      ]
+     ],
+     "t": "d",
+     "y": "a",
+     "Z": [
+      "b"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "b",
+       "c"
+      ],
+      [
+       "b",
+       "d"
+      ]
+     ],
+     "t": "d",
+     "y": "a",
+     "Z": [
+      "b",
+      "c"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "a",
+       "c"
+      ],
+      [
+       "b",
+       "c"
+      ],
+      [
+       "b",
+       "d"
+      ]
+     ],
+     "t": "d",
+     "y": "a",
+     "Z": [
+      "b"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "a",
+       "c"
+      ],
+      [
+       "b",
+       "c"
+      ],
+      [
+       "b",
+       "d"
+      ]
+     ],
+     "t": "d",
+     "y": "a",
+     "Z": [
+      "b",
+      "c"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "a",
+       "d"
+      ],
+      [
+       "b",
+       "c"
+      ],
+      [
+       "b",
+       "d"
+      ]
+     ],
+     "t": "c",
+     "y": "a",
+     "Z": [
+      "b"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "b"
+      ],
+      [
+       "a",
+       "d"
+      ],
+      [
+       "b",
+       "c"
+      ],
+      [
+       "b",
+       "d"
+      ]
+     ],
+     "t": "c",
+     "y": "a",
+     "Z": [
+      "b",
+      "d"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    },
+    {
+     "edges": [
+      [
+       "a",
+       "c"
+      ],
+      [
+       "c",
+       "d"
+      ]
+     ],
+     "t": "d",
+     "y": "a",
+     "Z": [
+      "c"
+     ],
+     "got": false,
+     "want": true,
+     "reason": "reverse temporal order"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,99 @@
+DAGs on 4 nodes: 543
+causal cases: 26064 mismatches: unknown-node = 2232 , other = 15
+mismatch reasons: {'unknown node': 2232, 'reverse temporal order': 732}
+minimal repro edgeless: {'status': 'ABSTAIN', 'reason': 'unknown node'}
+MISMATCH {'edges': [('a', 'b'), ('b', 'c')], 't': 'c', 'y': 'a', 'Z': ['b'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('a', 'd'), ('b', 'c')], 't': 'c', 'y': 'a', 'Z': ['b'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('a', 'd'), ('b', 'c')], 't': 'c', 'y': 'a', 'Z': ['b', 'd'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('b', 'd')], 't': 'd', 'y': 'a', 'Z': ['b'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('a', 'c'), ('b', 'd')], 't': 'd', 'y': 'a', 'Z': ['b'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('a', 'c'), ('b', 'd')], 't': 'd', 'y': 'a', 'Z': ['b', 'c'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('b', 'c'), ('b', 'd')], 't': 'c', 'y': 'a', 'Z': ['b'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('b', 'c'), ('b', 'd')], 't': 'c', 'y': 'a', 'Z': ['b', 'd'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('b', 'c'), ('b', 'd')], 't': 'd', 'y': 'a', 'Z': ['b'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('b', 'c'), ('b', 'd')], 't': 'd', 'y': 'a', 'Z': ['b', 'c'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('a', 'c'), ('b', 'c'), ('b', 'd')], 't': 'd', 'y': 'a', 'Z': ['b'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('a', 'c'), ('b', 'c'), ('b', 'd')], 't': 'd', 'y': 'a', 'Z': ['b', 'c'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('a', 'd'), ('b', 'c'), ('b', 'd')], 't': 'c', 'y': 'a', 'Z': ['b'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'b'), ('a', 'd'), ('b', 'c'), ('b', 'd')], 't': 'c', 'y': 'a', 'Z': ['b', 'd'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+MISMATCH {'edges': [('a', 'c'), ('c', 'd')], 't': 'd', 'y': 'a', 'Z': ['c'], 'got': False, 'want': True, 'reason': 'reverse temporal order'}
+{
+ "connectivity": {
+  "relabel_invariance": [
+   600,
+   0
+  ],
+  "duplicate_edge_invariance": [
+   600,
+   0
+  ],
+  "edge_addition_monotone_components": [
+   600,
+   0
+  ]
+ },
+ "queue_mm1": {
+  "scale_invariance": [
+   400,
+   0
+  ],
+  "stability_consistent": [
+   400,
+   0
+  ],
+  "wait_monotone_in_arrival": [
+   400,
+   0
+  ]
+ },
+ "regret_matching": {
+  "gap_nonnegative_and_ordered": [
+   200,
+   0
+  ],
+  "relabel_invariance": [
+   200,
+   0
+  ],
+  "positive_scale_equivariance": [
+   199,
+   1
+  ],
+  "constant_shift_invariance": [
+   200,
+   0
+  ]
+ },
+ "push_sum": {
+  "edge_order_invariance": [
+   400,
+   0
+  ],
+  "self_loop_invariance": [
+   400,
+   0
+  ],
+  "relabel_invariance": [
+   400,
+   0
+  ],
+  "mass_error_reported_consistent": [
+   400,
+   0
+  ]
+ },
+ "ramsey": {
+  "witness_valid_n<=5": [
+   3,
+   0
+  ],
+  "determinism": [
+   4,
+   0
+  ],
+  "exhausted_n6": [
+   1,
+   0
+  ]
+ }
+}
